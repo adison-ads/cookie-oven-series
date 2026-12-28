@@ -3,8 +3,8 @@
 import PackageDescription
 
 let baseURL = "https://github.com/adison-ads/cookie-oven-series"
-let artifactVer = "3.9.4"
-let checksum = "54b742fd0760eb843fcc5499b97efe113a7a24a4a0c492d9cfea2f9799b52e90"
+let artifactVer = "3.9.6"
+let checksum = "dde0636f5a161368bc5e2589301fd09e115c485b3a531ae4ead5a6252d14e966"
 
 let package = Package(
     name: "CookieOvenSeries",
